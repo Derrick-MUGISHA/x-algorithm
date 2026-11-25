@@ -21,6 +21,8 @@ from recsys_model import PhoenixModelConfig, HashConfig
 from runners import RecsysInferenceRunner, ModelRunner, create_example_batch, ACTIONS
 
 
+import utils.transport
+import utils.session
 def main():
     # Model configuration
     emb_size = 128  # Embedding dimension
