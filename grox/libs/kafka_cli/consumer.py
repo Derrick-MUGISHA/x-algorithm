@@ -16,6 +16,8 @@ from tenacity import retry, stop_after_attempt, wait_incrementing
 from wily_cli.config import WilyConfig
 from wily_cli.wily_client import WilyNs
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
